@@ -87,7 +87,7 @@ Full writeup with every chart is in [ANALYSIS.md](ANALYSIS.md).
 
 | Monthly revenue | Customer segments (RFM) | Cohort retention |
 |---|---|---|
-| ![](visualizations/01_monthly_revenue.png) | ![](visualizations/04_rfm_segments.png) | ![](visualizations/06_cohort_retention.png) |
+| ![image_alt](https://github.com/Nikkmr/ecommerce-sales-analysis/blob/75e8cb98d0a7664700bd9105a2202099cc5319b5/visualization/01_monthly_revenue.png) | ![](visualizations/04_rfm_segments.png) | ![](visualizations/06_cohort_retention.png) |
 
 ## How to run it
 
@@ -121,6 +121,13 @@ jupyter notebook notebooks/1_data_exploration.ipynb
 | Business intelligence | Power BI |
 | Analysis | SQL, RFM, cohort analysis, descriptive statistics |
 
-## License
+## Author
 
-[MIT](LICENSE), free to use as reference.
+**Nikhil Kumar**
+
+Aspiring Data Analyst
+
+B.Tech Computer Science and Engineering
+
+GitHub: https://github.com/Nikkmr
+LinkedIn: https://linkedin.com/in/nikhil-kumar-40789124b

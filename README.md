@@ -92,9 +92,6 @@ Full writeup with every chart is in [ANALYSIS.md](ANALYSIS.md).
 ## How to run it
 
 ```bash
-# 1. clone
-git clone https://github.com/Nikkmr/ecommerce-sales-analysis.git
-cd ecommerce-sales-analysis
 
 # 2. install dependencies
 pip install -r requirements.txt
@@ -120,3 +117,14 @@ jupyter notebook notebooks/1_data_exploration.ipynb
 | Visualization | Matplotlib, Seaborn |
 | Business intelligence | Power BI |
 | Analysis | SQL, RFM, cohort analysis, descriptive statistics |
+
+## Author
+
+**Nikhil Kumar**
+
+Aspiring Data Analyst
+
+B.Tech Computer Science and Engineering
+
+GitHub: https://github.com/Nikkmr
+LinkedIn: https://linkedin.com/in/nikhil-kumar-40789124b

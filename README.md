@@ -87,7 +87,7 @@ Full writeup with every chart is in [ANALYSIS.md](ANALYSIS.md).
 
 | Monthly revenue | Customer segments (RFM) | Cohort retention |
 |---|---|---|
-| ![](visualizations/01_monthly_revenue.png) | ![](visualizations/04_rfm_segments.png) | ![](visualizations/06_cohort_retention.png) |
+| ![image_alt](https://github.com/Nikkmr/ecommerce-sales-analysis/blob/ec7242965e79e47b3cb593e531aee28c0bd8e096/visualization/01_monthly_revenue.png) | ![](visualizations/04_rfm_segments.png) | ![](visualizations/06_cohort_retention.png) |
 
 ## How to run it
 

@@ -92,6 +92,9 @@ Full writeup with every chart is in [ANALYSIS.md](ANALYSIS.md).
 ## How to run it
 
 ```bash
+# 1. clone
+git clone https://github.com/Nikkmr/ecommerce-sales-analysis.git
+cd ecommerce-sales-analysis
 
 # 2. install dependencies
 pip install -r requirements.txt
